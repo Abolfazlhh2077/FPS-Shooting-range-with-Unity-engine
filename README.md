@@ -6,7 +6,10 @@ THIS GAME FEATURES:
 - realistic recoil system implemented with procedural animations.
 - double view aiming system
 - realistic scope view made with render texture to create a picture in picture and tunneled view effect.
-
+- all assets are downloaded from the internet, but the code and overal mechanics of the game is done by me.
 
 feel free to fork the project and implement your changes on it. just take note that the current code is messy and the overall architecture is bad due to lack of experience and treating the whole thing as a learning project not a design one.
   
+# IPORTANT NOTE
+download the "external assets" folder from the link below, and then extract it in the assets folder
+https://drive.google.com/file/d/1Ef1LHJw2g68oLZLDrXs1569rqTR1gmlz/view?usp=sharing
