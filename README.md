@@ -13,3 +13,7 @@ feel free to fork the project and implement your changes on it. just take note t
 # IPORTANT NOTE
 download the "external assets" folder from the link below, and then extract it in the assets folder
 https://drive.google.com/file/d/1Ef1LHJw2g68oLZLDrXs1569rqTR1gmlz/view?usp=sharing
+
+
+# DOWNLOAD THE READY BUILD
+https://drive.google.com/file/d/1s_Q91CvL5QAD5EOnw4a9P7WIpnHemsW4/view?usp=sharing
