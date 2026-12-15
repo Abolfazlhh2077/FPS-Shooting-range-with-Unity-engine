@@ -10,7 +10,7 @@ THIS GAME FEATURES:
 
 feel free to fork the project and implement your changes on it. just take note that the current code is messy and the overall architecture is bad due to lack of experience and treating the whole thing as a learning project not a design one.
   
-# IPORTANT NOTE
+# IMPORTANT NOTE
 download the "external assets" folder from the link below, and then extract it in the assets folder
 https://drive.google.com/file/d/1Ef1LHJw2g68oLZLDrXs1569rqTR1gmlz/view?usp=sharing
 
